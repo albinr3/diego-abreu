@@ -1,5 +1,9 @@
 # Module 6 — High-Ticket Sales Calls
 
+For unsolicited phone prospecting, gatekeeper access, or booking a meeting,
+read [Module 11](11-cold-calling.md). A booking call has a different objective
+and does not require this module's full sales-call format or pitch duration.
+
 ## Call stages
 
 Diego describes a structured call with separate stages:
@@ -43,6 +47,12 @@ Framework stays consistent, content changes.
 
 Diego's model treats the person asking questions as controlling the conversation. After answering a legitimate question, return to a relevant question/next step rather than letting the call become an unstructured interrogation.
 
+The additional cold-calling transcript reinforces this: after addressing an
+objection, ask a relevant next-step question rather than stopping at the
+rebuttal. It also distinguishes open discovery questions (what the prospect
+tried, what failed, what they need) from closed decision/scheduling questions.
+See Module 11 for examples and the limits of this guidance.
+
 ## Vocal delivery
 
 He emphasizes:
@@ -61,6 +71,13 @@ Do not use vague praise simply to please the prospect. If recognition is appropr
 ## Do not automatically discount
 
 Diego strongly discourages reducing price when pressured. He prefers questions that lead the prospect to articulate the difference between price and result/confidence.
+
+In the [cold-calling continuation](11-cold-calling.md#price-pressure-discount-versus-a-different-compensation-model),
+he distinguishes discounting from lowering a fixed fee in exchange for a share
+of generated profit, expecting higher total compensation. This is a different
+commercial model, not an automatic objection-handling concession. Use Module
+11's source caveats and economic checks before suggesting it; still confirm
+the actual decision barrier before offering a special condition.
 
 ## Do not assume objections
 

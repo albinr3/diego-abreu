@@ -8,6 +8,22 @@ Sales growth can exceed fulfillment capacity. Diego describes reaching roughly �
 
 Marketing creates clients. Fulfillment creates results. A business can fail if either side scales much faster than the other.
 
+## Connect sales promises to delivery
+
+In the additional [cold-calling transcript](../sources/11-cold-calling-transcript.txt),
+Diego warns against sales teams promising whatever closes the deal while a
+separate delivery team absorbs the consequences. He also asks delivery teams
+to cooperate rather than reflexively reject reasonable requests. His standard
+for good selling includes the ability to sell again to the same client because
+the original promise was fulfilled; a one-off close alone is insufficient.
+
+**Operational inference:** Agree on deliverable promises, scope, exceptions,
+timelines, and capacity before sales scales. Include the commitments and client
+expectations in the sales-to-delivery handoff; review recurring mismatches
+together. Use renewals/repeat purchases where the service model supports them,
+client outcomes, and delivery burden alongside new-sales volume. These are
+practical applications, not a handoff template or KPI system dictated by Diego.
+
 ## Clear ownership
 
 As the team grows, every recurring process needs clarity about:
@@ -69,6 +85,22 @@ The business needs not only SOPs but also a process for creating, storing, updat
 ## Systems over dependence on stars
 
 Diego prefers strong structures that let solid people perform consistently rather than building an organization that depends on rare “superstar” employees. Treat this as an organizational philosophy, not a mathematical law.
+
+## Sales training and leadership
+
+In the [closing remarks of the cold-calling video](11-cold-calling.md#training-sellers-and-building-a-team),
+Diego favors process understanding over charisma alone when choosing someone
+to train or lead sellers: personal selling ability does not necessarily mean
+someone can explain why a sale happened or teach another person to improve.
+He also values the combination of interpersonal skills and process mastery.
+Treat this as his hiring philosophy, not proof that charismatic sellers cannot
+lead teams.
+
+**Operational inference:** For a trainer or sales lead, assess a sample call
+diagnosis, the explanation of the relevant stage and barrier, and a coaching
+exercise that makes a specific improvement teachable. In onboarding, use call
+reviews and targeted practice to transfer the process rather than asking new
+hires merely to copy the strongest closer's personality.
 
 ## Profitability by client/service
 

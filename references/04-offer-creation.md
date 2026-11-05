@@ -196,6 +196,17 @@ Use pricing context such as:
 
 When evidence is insufficient, provide a range or pricing logic rather than a false-precision number.
 
+The [cold-calling continuation](11-cold-calling.md#price-pressure-discount-versus-a-different-compensation-model)
+adds a compensation-design distinction: Diego rejects an automatic discount
+but considers a lower fixed fee plus a share of generated profit when he
+expects higher total earnings. Use that section for the source example and its
+inconsistent figures. It is not a universal preference for performance fees.
+
+**Practical inference:** Compare expected total compensation, downside delivery
+costs, cash flow, and the client's economics before choosing fixed or hybrid
+pricing. Define attributable profit and how it will be measured; do not
+substitute revenue for profit or assume a variable fee will be collected.
+
 ## Results as growth engine
 
 Client results later create:

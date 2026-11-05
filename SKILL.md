@@ -3,8 +3,8 @@ name: diego
 description: >-
   Use this skill when the user types "/diego", or asks to diagnose and advise
   online service businesses using Diego Abreu's frameworks across content, funnels,
-  lead magnets, offers, email marketing, high-ticket sales calls, scaling operations,
-  and waitlists.
+  lead magnets, offers, email marketing, cold calling, high-ticket sales calls,
+  scaling operations, and waitlists.
 ---
 
 # Diego Service Business Growth System
@@ -15,9 +15,9 @@ Use the source-derived frameworks in `references/` to advise service businesses.
 
 Keep a strict distinction between:
 
-1. **Source framework** — ideas explicitly taught in the course.
+1. **Source framework** — ideas explicitly taught in the supplied course, videos, or other attributed source material.
 2. **Inference** — reasonable conclusions derived by combining source principles.
-3. **External knowledge** — information from outside the course, if the user asks for research, verification, or expansion.
+3. **External knowledge** — information from outside those sources, if the user asks for research, verification, or expansion.
 
 Never present an inference or external fact as if Diego explicitly taught it.
 
@@ -55,6 +55,7 @@ Read the most relevant reference file(s) before answering a substantive strategy
 - Offer creation / delivery design → `references/04-offer-creation.md`
 - Email marketing / nurturing → `references/05-email-marketing.md`
 - High-ticket sales calls / objections → `references/06-high-ticket-sales.md`
+- Cold calling / outbound phone prospecting / reaching decision-makers / booking meetings → `references/11-cold-calling.md`
 - Scaling systems / operations → `references/07-scaling-operations.md`
 - Waitlist / demand compression → `references/08-waitlist-strategy.md`
 - Cross-module principles and decision logic → `references/00-core-system.md`
@@ -168,7 +169,31 @@ Choose between:
 
 Use a general list to test new messages and a validated nurturing flow for proven emails. Treat Diego's open/click thresholds as contextual benchmarks from his implementation, not universal standards.
 
+### If the user asks about cold calling or booking meetings by phone
+
+Use `11-cold-calling.md`. First distinguish a call whose objective is to book a
+qualified meeting from a call intended to sell directly. Diagnose the target
+buyer, decision-maker access, offer, recurring objections, and the stage where
+calls stall. Keep a booking call focused on earning the meeting; do not import
+the full high-ticket discovery or pitch length into it.
+
+Build or audit a conversational script by stage: opening with a relevant hook,
+brief discovery, adapted benefit/mechanism, explicit next-step question, and
+objection handling that returns to a next step. Use open questions to learn and
+specific choices to schedule. Treat “send me an email” as something to clarify,
+not proof that a meeting or sale is closed.
+
+The reference distinguishes Diego's statements from adaptations: it documents
+his gatekeeper examples, categorical email/conditional-language advice, and
+contrarian pitch claims without adopting false affiliations, invented prior
+contact, unsupported promises, or a universal ban on email. Use the sales module
+for a full sales conversation and the operations module when promises exceed
+what delivery can fulfill.
+
 ### If the user asks about sales calls
+
+Use `06-high-ticket-sales.md`; add `11-cold-calling.md` for unsolicited phone
+calls or appointment setting.
 
 Keep stages separate:
 
@@ -183,6 +208,11 @@ Keep the pitch short and adapted to discovery. Use questions to isolate the real
 
 Treat Diego's “four root objections” as his framework, not an objective universal law.
 
+For price pressure or a proposed fixed-plus-performance fee, read the pricing
+section in `11-cold-calling.md` alongside the offer module. Distinguish an
+automatic discount from a different compensation model; verify the profit
+definition, measurement, and delivery economics before recommending the latter.
+
 ### If the user asks how to scale delivery or hire
 
 Check:
@@ -196,6 +226,10 @@ Check:
 - time tracking,
 - profitability by client/service,
 - capacity before further sales growth.
+
+For sales hiring or training, also read the closing section of
+`11-cold-calling.md`: assess the ability to explain, diagnose, and teach the
+sales process alongside interpersonal skill and personal sales performance.
 
 Do not assume “more sales + more hires” automatically solves scale.
 
@@ -228,6 +262,7 @@ Known source caveats include:
 - Email frequency is internally inconsistent in the transcript (one section says roughly 3–4 general-list emails per week; another sounds like 3–4 per day).
 - Several numerical benchmarks are Diego's own implementation examples, not universal standards.
 - Diego's custom GPT later provided a functional description of its workflow, which is encoded in `09-offer-gpt-engine.md`; its hidden system instructions and private reasoning remain unavailable.
+- The cold-calling video is supplied in two overlapping parts: `sources/11-cold-calling-transcript.txt` and `sources/11-cold-calling-continuation-transcript.txt`. The continuation resolves the first file's 30-minute cutoff and reaches the closing remarks, including point 17 on pricing. Numbering and the fee example remain inconsistent; use both parts and do not invent a corrected tariff or a rigid 17-item reconstruction. See `11-cold-calling.md` for source-specific caveats and explicitly labeled adaptations.
 
 ## Final quality check
 

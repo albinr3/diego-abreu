@@ -20,7 +20,17 @@ Actúa de forma nativa mediante el comando slash **`/diego`** en entornos de pro
   - `07-scaling-operations.md` — Escalado de procesos, margen, capacidad y SOPs.
   - `08-waitlist-strategy.md` — Compresión de demanda y listas de espera con escasez real.
   - `09-offer-gpt-engine.md` — Motor paso a paso de investigación y oferta.
-- `sources/` — Transcripciones de referencia completas de los entrenamientos.
+  - `10-paid-media-andromeda.md` — Publicidad, portfolios creativos y ventanas de conversión.
+  - `11-cold-calling.md` — Llamadas en frío, acceso al decisor, guiones y agendado de reuniones.
+- `sources/` — Transcripciones y descripciones de las fuentes; sus limitaciones se indican en los módulos.
+
+El módulo de llamadas en frío se basa en `sources/11-cold-calling-transcript.txt`
+y `sources/11-cold-calling-continuation-transcript.txt`. La segunda parte completa
+el corte de la primera y llega al cierre del video: añade el uso del nombre del
+prospecto, el punto 17 sobre precios y la formación de vendedores. El módulo
+separa las enseñanzas de Diego de las adaptaciones prácticas y señala las
+inconsistencias de numeración y cifras del ejemplo de fijo más participación
+en beneficios.
 
 ---
 
@@ -104,4 +114,6 @@ Al escribir `/diego`, el agente aplica la secuencia diagnóstica y consulta los 
 - `/diego Audita esta oferta por sellability (facilidad de venta) y deliverability (cumplimiento).`
 - `/diego Diseña la secuencia de nurturing y bienvenida por email para esta oferta.`
 - `/diego Cómo manejar la objeción de 'es muy caro' o 'tengo que hablarlo con mi socio' sin hacer descuentos.`
+- `/diego Crea un guion de llamada en frío para agendar reuniones con dueños de clínicas y manejar "mándame un correo".`
+- `/diego Audita este guion de prospección: indica en qué etapa se atasca y cómo mejorarlo.`
 - `/diego Estamos al 100% de capacidad de clientes. ¿Cómo preparar las operaciones antes de contratar?`
