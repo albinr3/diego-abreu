@@ -1,0 +1,1269 @@
+{
+  "version": 1,
+  "channel": {
+    "name": "Diego Abreu",
+    "channelId": "UCEXTlQdYOYzQ6k2GAUF0I5Q",
+    "handle": "@diegoabreu_",
+    "subscriberCount": 5190,
+    "channelUrl": "https://www.youtube.com/channel/UCEXTlQdYOYzQ6k2GAUF0I5Q",
+    "description": "Soy Diego Abreu y en este canal te enseñaré a crear sistemas de venta para vender servicios online de alto valor a través de contenido orgánico, anuncios efectivos y embudos de venta.\n\n¿Qué encontrarás aquí?\n\nEstrategias para incrementar los ingresos de tu negocio online \n\nTécnicas de ventas probadas para editores, coaches y dueños de agencias.\n\nGuías paso a paso para crear ofertas irresistibles y convertir prospectos en clientes.\n\nCómo utilizar la inteligencia artificial para optimizar tus ventas y ahorrar tiempo.\n\nEmbudos de ventas secretos en Instagram Youtube y Facebook para agendar más llamadas de ventas.\n\nMétodos para hacer anuncios de Facebook que superen a tu competencia.\n\nCasos de estudio y ejemplos prácticos de negocios exitosos que han implementado estas \n",
+    "tags": [
+      "marketing digital",
+      "funnels",
+      "embudos de venta",
+      "facebook ads",
+      "google ads",
+      "email marketing",
+      "appoimment setter",
+      "ventas",
+      "negocios digitales",
+      "automatizacion",
+      "inteligencia artificial",
+      "diego abreu",
+      "cold mail",
+      "Linkedin",
+      "linkedin ads",
+      "creacion de contenido",
+      "instagram",
+      "tiktok",
+      "vsl funnel",
+      "ventas por Whatsapp",
+      "whatsapp marketing",
+      "sdr",
+      "account manager"
+    ],
+    "avatarUrl": "https://yt3.googleusercontent.com/USMmiVqFWsxScJ4SVFxPIUWn_NMyXsrrZeu8dkVcOTcXclf610nM73oS5S6Abo33pZ2veswFkg=s0"
+  },
+  "language": "es",
+  "createdAt": "2026-11-26T16:40:46.294Z",
+  "updatedAt": "2026-11-26T16:48:31.865Z",
+  "videos": {
+    "V3cB_n_ufP0": {
+      "videoId": "V3cB_n_ufP0",
+      "title": "La mayoría de los vendedores no superarían esta prueba [LOS JUEGOS DEL CLOSING]",
+      "url": "https://www.youtube.com/watch?v=V3cB_n_ufP0",
+      "uploadDate": "",
+      "durationSeconds": 10574,
+      "state": "no-captions",
+      "chunkCount": 0,
+      "wordCount": 0
+    },
+    "OzGeV9BK_ZQ": {
+      "videoId": "OzGeV9BK_ZQ",
+      "title": "These questions will multiply your closing rate",
+      "url": "https://www.youtube.com/watch?v=OzGeV9BK_ZQ",
+      "uploadDate": "20261013",
+      "durationSeconds": 502,
+      "state": "indexed",
+      "chunkCount": 10,
+      "wordCount": 2192
+    },
+    "6S2vuEBbTgM": {
+      "videoId": "6S2vuEBbTgM",
+      "title": "How we helped a Real Estate SaaS go from $5K/mo to generating $70K in 3 months",
+      "url": "https://www.youtube.com/watch?v=6S2vuEBbTgM",
+      "uploadDate": "20261001",
+      "durationSeconds": 384,
+      "state": "indexed",
+      "chunkCount": 6,
+      "wordCount": 1200
+    },
+    "EW3wmQi5_Tc": {
+      "videoId": "EW3wmQi5_Tc",
+      "title": "How to choose the right lead magnet (most funnels fail at this)",
+      "url": "https://www.youtube.com/watch?v=EW3wmQi5_Tc",
+      "uploadDate": "20260929",
+      "durationSeconds": 503,
+      "state": "indexed",
+      "chunkCount": 8,
+      "wordCount": 1693
+    },
+    "0X5WF84izFE": {
+      "videoId": "0X5WF84izFE",
+      "title": "We changed the AVATAR and multiplied our closing rate and ticket price while reducing cost per ca...",
+      "url": "https://www.youtube.com/watch?v=0X5WF84izFE",
+      "uploadDate": "20260727",
+      "durationSeconds": 3201,
+      "state": "indexed",
+      "chunkCount": 48,
+      "wordCount": 11070
+    },
+    "bV2yxXkmyuU": {
+      "videoId": "bV2yxXkmyuU",
+      "title": "Viral vs. Niche Content? Which Is Better for Selling Services/Info Products on Social Media",
+      "url": "https://www.youtube.com/watch?v=bV2yxXkmyuU",
+      "uploadDate": "20260716",
+      "durationSeconds": 730,
+      "state": "indexed",
+      "chunkCount": 14,
+      "wordCount": 3018
+    },
+    "LCFuRZ_bvlk": {
+      "videoId": "LCFuRZ_bvlk",
+      "title": "Writing Ads: How we made 88K with a €2500 investment selling LinkedIn consulting.",
+      "url": "https://www.youtube.com/watch?v=LCFuRZ_bvlk",
+      "uploadDate": "20260708",
+      "durationSeconds": 599,
+      "state": "indexed",
+      "chunkCount": 8,
+      "wordCount": 1639
+    },
+    "7YXooAN72R8": {
+      "videoId": "7YXooAN72R8",
+      "title": "How they went from fearing another month of zero sales to €65k/month with a 26 ROAS",
+      "url": "https://www.youtube.com/watch?v=7YXooAN72R8",
+      "uploadDate": "20260701",
+      "durationSeconds": 1728,
+      "state": "indexed",
+      "chunkCount": 26,
+      "wordCount": 5843
+    },
+    "xC9CuUAvGM8": {
+      "videoId": "xC9CuUAvGM8",
+      "title": "How Your SDRs/Setters Should Cold Call to Reach $1M ARR With Your Online Business",
+      "url": "https://www.youtube.com/watch?v=xC9CuUAvGM8",
+      "uploadDate": "20260619",
+      "durationSeconds": 1517,
+      "state": "indexed",
+      "chunkCount": 22,
+      "wordCount": 4839
+    },
+    "kFBnddG51YI": {
+      "videoId": "kFBnddG51YI",
+      "title": "The strategy to go from 5K to 43K/month with a gym consultancy",
+      "url": "https://www.youtube.com/watch?v=kFBnddG51YI",
+      "uploadDate": "20260615",
+      "durationSeconds": 1896,
+      "state": "indexed",
+      "chunkCount": 28,
+      "wordCount": 6475
+    },
+    "hE35vCcZ-B0": {
+      "videoId": "hE35vCcZ-B0",
+      "title": "Talent vs. Systems: How to Maximize SME Performance",
+      "url": "https://www.youtube.com/watch?v=hE35vCcZ-B0",
+      "uploadDate": "20260613",
+      "durationSeconds": 3209,
+      "state": "indexed",
+      "chunkCount": 45,
+      "wordCount": 10078
+    },
+    "m2S2OmUgYTs": {
+      "videoId": "m2S2OmUgYTs",
+      "title": "Fashion Consulting: From selling at €450 to closing at €19,000/month | Diego Abreu & Javier Furio",
+      "url": "https://www.youtube.com/watch?v=m2S2OmUgYTs",
+      "uploadDate": "20260602",
+      "durationSeconds": 1307,
+      "state": "indexed",
+      "chunkCount": 19,
+      "wordCount": 4402
+    },
+    "sPBpx1U6jRo": {
+      "videoId": "sPBpx1U6jRo",
+      "title": "From his WORST month to €30k/month recurring in 45 days. | David Vaquerizo & Diego Abreu",
+      "url": "https://www.youtube.com/watch?v=sPBpx1U6jRo",
+      "uploadDate": "20260511",
+      "durationSeconds": 1796,
+      "state": "indexed",
+      "chunkCount": 27,
+      "wordCount": 6338
+    },
+    "FBeyUCtB13U": {
+      "videoId": "FBeyUCtB13U",
+      "title": "How to recover calls from your sales team (Live)",
+      "url": "https://www.youtube.com/watch?v=FBeyUCtB13U",
+      "uploadDate": "20260508",
+      "durationSeconds": 501,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1945
+    },
+    "3yBctxE5ILs": {
+      "videoId": "3yBctxE5ILs",
+      "title": "500 calls a day? I analyze Jaime Higuera's Growth Partner Funnel",
+      "url": "https://www.youtube.com/watch?v=3yBctxE5ILs",
+      "uploadDate": "20260421",
+      "durationSeconds": 1783,
+      "state": "indexed",
+      "chunkCount": 30,
+      "wordCount": 6655
+    },
+    "U6gsLpY-66o": {
+      "videoId": "U6gsLpY-66o",
+      "title": "We're on track to reach 2.5M/year, and these are my mistakes and lessons learned.",
+      "url": "https://www.youtube.com/watch?v=U6gsLpY-66o",
+      "uploadDate": "20260416",
+      "durationSeconds": 673,
+      "state": "indexed",
+      "chunkCount": 13,
+      "wordCount": 2819
+    },
+    "8Z_Pvw0A3Y0": {
+      "videoId": "8Z_Pvw0A3Y0",
+      "title": "How to scale to €1M/year with a minimalist team and a +70% margin | Pau Escrig & Diego Abreu",
+      "url": "https://www.youtube.com/watch?v=8Z_Pvw0A3Y0",
+      "uploadDate": "20260408",
+      "durationSeconds": 2222,
+      "state": "indexed",
+      "chunkCount": 31,
+      "wordCount": 7289
+    },
+    "aWU1txIelaE": {
+      "videoId": "aWU1txIelaE",
+      "title": "From 15K to 102K in 30 days by doing the exact opposite of his competition | Diego Abreu and Past...",
+      "url": "https://www.youtube.com/watch?v=aWU1txIelaE",
+      "uploadDate": "20260326",
+      "durationSeconds": 2608,
+      "state": "indexed",
+      "chunkCount": 37,
+      "wordCount": 8625
+    },
+    "pmPByIdi7d4": {
+      "videoId": "pmPByIdi7d4",
+      "title": "The 5 changes we added to Adria Prats' program",
+      "url": "https://www.youtube.com/watch?v=pmPByIdi7d4",
+      "uploadDate": "20260317",
+      "durationSeconds": 1166,
+      "state": "indexed",
+      "chunkCount": 22,
+      "wordCount": 5044
+    },
+    "ZPcaDfVQPkc": {
+      "videoId": "ZPcaDfVQPkc",
+      "title": "We analyze the errors in your service during a sales call",
+      "url": "https://www.youtube.com/watch?v=ZPcaDfVQPkc",
+      "uploadDate": "20260225",
+      "durationSeconds": 1029,
+      "state": "indexed",
+      "chunkCount": 21,
+      "wordCount": 4030
+    },
+    "ujkjFS6Md3Q": {
+      "videoId": "ujkjFS6Md3Q",
+      "title": "How to sell without social proof: Don't work for free to get testimonials",
+      "url": "https://www.youtube.com/watch?v=ujkjFS6Md3Q",
+      "uploadDate": "20260210",
+      "durationSeconds": 546,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1898
+    },
+    "-uKcJTPap7M": {
+      "videoId": "-uKcJTPap7M",
+      "title": "What you should NEVER write in the body of the ad",
+      "url": "https://www.youtube.com/watch?v=-uKcJTPap7M",
+      "uploadDate": "20260205",
+      "durationSeconds": 1051,
+      "state": "indexed",
+      "chunkCount": 15,
+      "wordCount": 3282
+    },
+    "Bj_t2FLpv7o": {
+      "videoId": "Bj_t2FLpv7o",
+      "title": "This is how email marketing services for eCommerce are sold today",
+      "url": "https://www.youtube.com/watch?v=Bj_t2FLpv7o",
+      "uploadDate": "20260202",
+      "durationSeconds": 1456,
+      "state": "indexed",
+      "chunkCount": 20,
+      "wordCount": 4509
+    },
+    "z6Ql009xyBk": {
+      "videoId": "z6Ql009xyBk",
+      "title": "Niche or prison? How to avoid getting locked up when selling services",
+      "url": "https://www.youtube.com/watch?v=z6Ql009xyBk",
+      "uploadDate": "20260129",
+      "durationSeconds": 984,
+      "state": "indexed",
+      "chunkCount": 14,
+      "wordCount": 3115
+    },
+    "w_cSCoavS8E": {
+      "videoId": "w_cSCoavS8E",
+      "title": "5 Changes That Unlocked Your Agency in the Automotive Sector",
+      "url": "https://www.youtube.com/watch?v=w_cSCoavS8E",
+      "uploadDate": "20260127",
+      "durationSeconds": 2109,
+      "state": "indexed",
+      "chunkCount": 29,
+      "wordCount": 6618
+    },
+    "TZ1jIByzooE": {
+      "videoId": "TZ1jIByzooE",
+      "title": "Como elegir socios, mentores y trabajadores correctamente (9 claves para escoger correctamente)",
+      "url": "https://www.youtube.com/watch?v=TZ1jIByzooE",
+      "uploadDate": "20260122",
+      "durationSeconds": 1052,
+      "state": "indexed",
+      "chunkCount": 16,
+      "wordCount": 3656
+    },
+    "foZ0-AfbexE": {
+      "videoId": "foZ0-AfbexE",
+      "title": "How we created and scaled a law firm to $170K/month in 45 days",
+      "url": "https://www.youtube.com/watch?v=foZ0-AfbexE",
+      "uploadDate": "20251218",
+      "durationSeconds": 1133,
+      "state": "indexed",
+      "chunkCount": 16,
+      "wordCount": 3340
+    },
+    "-EA6zmJIuNk": {
+      "videoId": "-EA6zmJIuNk",
+      "title": "We fixed a live VSL... make these changes to double the conversion",
+      "url": "https://www.youtube.com/watch?v=-EA6zmJIuNk",
+      "uploadDate": "20251208",
+      "durationSeconds": 536,
+      "state": "indexed",
+      "chunkCount": 8,
+      "wordCount": 1648
+    },
+    "PEXtwLhuzbA": {
+      "videoId": "PEXtwLhuzbA",
+      "title": "The biggest mistake when selling AI, how to know which service to promote",
+      "url": "https://www.youtube.com/watch?v=PEXtwLhuzbA",
+      "uploadDate": "20251203",
+      "durationSeconds": 549,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1898
+    },
+    "ONBiT1nuZno": {
+      "videoId": "ONBiT1nuZno",
+      "title": "12 Mistakes That Ruin Your Closings (And How to Avoid Them Step by Step) - High Ticket Sales Tech...",
+      "url": "https://www.youtube.com/watch?v=ONBiT1nuZno",
+      "uploadDate": "20251124",
+      "durationSeconds": 1241,
+      "state": "indexed",
+      "chunkCount": 18,
+      "wordCount": 3942
+    },
+    "81dIx__MCbg": {
+      "videoId": "81dIx__MCbg",
+      "title": "How we scaled a new project to $139,500/month in 90 days",
+      "url": "https://www.youtube.com/watch?v=81dIx__MCbg",
+      "uploadDate": "20251118",
+      "durationSeconds": 826,
+      "state": "indexed",
+      "chunkCount": 13,
+      "wordCount": 2755
+    },
+    "HkUbRSGHmEU": {
+      "videoId": "HkUbRSGHmEU",
+      "title": "The step-by-step system for selling high-ticket SEO without fighting over prices",
+      "url": "https://www.youtube.com/watch?v=HkUbRSGHmEU",
+      "uploadDate": "20251116",
+      "durationSeconds": 1478,
+      "state": "indexed",
+      "chunkCount": 22,
+      "wordCount": 5051
+    },
+    "8p7IE1UR5jA": {
+      "videoId": "8p7IE1UR5jA",
+      "title": "How to close 40% of your High Ticket calls with 3 changes",
+      "url": "https://www.youtube.com/watch?v=8p7IE1UR5jA",
+      "uploadDate": "20251112",
+      "durationSeconds": 1599,
+      "state": "indexed",
+      "chunkCount": 23,
+      "wordCount": 5010
+    },
+    "D-GWxHqJWSE": {
+      "videoId": "D-GWxHqJWSE",
+      "title": "Cómo diseñar una oferta de automatizaciónes que se venda sola",
+      "url": "https://www.youtube.com/watch?v=D-GWxHqJWSE",
+      "uploadDate": "20251107",
+      "durationSeconds": 1209,
+      "state": "indexed",
+      "chunkCount": 17,
+      "wordCount": 3826
+    },
+    "VqjBJoKj280": {
+      "videoId": "VqjBJoKj280",
+      "title": "This mistake on YOUR LANDING PAGE is why you're NOT CLOSING High Ticket sales on calls",
+      "url": "https://www.youtube.com/watch?v=VqjBJoKj280",
+      "uploadDate": "20251022",
+      "durationSeconds": 599,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1888
+    },
+    "fcDi62hIa5M": {
+      "videoId": "fcDi62hIa5M",
+      "title": "It doesn't matter how good your offer is, your digital business will fail if you don't have this",
+      "url": "https://www.youtube.com/watch?v=fcDi62hIa5M",
+      "uploadDate": "20251017",
+      "durationSeconds": 518,
+      "state": "indexed",
+      "chunkCount": 7,
+      "wordCount": 1492
+    },
+    "mQ-rz2ypwXA": {
+      "videoId": "mQ-rz2ypwXA",
+      "title": "Los 6 FUNNELS para escalar a 6 cifras mensuales (nuestros sistemas por dentro)",
+      "url": "https://www.youtube.com/watch?v=mQ-rz2ypwXA",
+      "uploadDate": "20251013",
+      "durationSeconds": 2025,
+      "state": "indexed",
+      "chunkCount": 30,
+      "wordCount": 6486
+    },
+    "Ve5IUjZaHHI": {
+      "videoId": "Ve5IUjZaHHI",
+      "title": "El secreto para vender cualquier high ticket en llamada",
+      "url": "https://www.youtube.com/watch?v=Ve5IUjZaHHI",
+      "uploadDate": "",
+      "durationSeconds": 890,
+      "state": "no-captions",
+      "chunkCount": 0,
+      "wordCount": 0
+    },
+    "Z3inNQRYIFA": {
+      "videoId": "Z3inNQRYIFA",
+      "title": "The STRATEGY that took their INFPRODUCT to 20K/month with only €750 of investment",
+      "url": "https://www.youtube.com/watch?v=Z3inNQRYIFA",
+      "uploadDate": "20250922",
+      "durationSeconds": 1520,
+      "state": "indexed",
+      "chunkCount": 22,
+      "wordCount": 4955
+    },
+    "Eg3KwPob20w": {
+      "videoId": "Eg3KwPob20w",
+      "title": "Como pasar de 10K/mes a 50K con tu Consultoria/Agencia (Consultoria en vivo)",
+      "url": "https://www.youtube.com/watch?v=Eg3KwPob20w",
+      "uploadDate": "20250918",
+      "durationSeconds": 734,
+      "state": "indexed",
+      "chunkCount": 11,
+      "wordCount": 2376
+    },
+    "Liq4D8dEAZk": {
+      "videoId": "Liq4D8dEAZk",
+      "title": "How to grow a SaaS with Meta Ads: from €724 to €40,000 (real case)",
+      "url": "https://www.youtube.com/watch?v=Liq4D8dEAZk",
+      "uploadDate": "20250909",
+      "durationSeconds": 1861,
+      "state": "indexed",
+      "chunkCount": 26,
+      "wordCount": 5825
+    },
+    "U56gBewnI8I": {
+      "videoId": "U56gBewnI8I",
+      "title": "1 HORA de CONSULTORIA de PAGO filtrada: Embudos, Hipercalificacion y cierres",
+      "url": "https://www.youtube.com/watch?v=U56gBewnI8I",
+      "uploadDate": "20250819",
+      "durationSeconds": 2811,
+      "state": "indexed",
+      "chunkCount": 39,
+      "wordCount": 8828
+    },
+    "pCMzlm_PrU4": {
+      "videoId": "pCMzlm_PrU4",
+      "title": "Why chasing a low CPL can cost you dearly (real example)",
+      "url": "https://www.youtube.com/watch?v=pCMzlm_PrU4",
+      "uploadDate": "20250811",
+      "durationSeconds": 732,
+      "state": "indexed",
+      "chunkCount": 11,
+      "wordCount": 2496
+    },
+    "Z74EQnzYd3Y": {
+      "videoId": "Z74EQnzYd3Y",
+      "title": "Dejo el COPYWRITING y ahora vende servicios premium a asesores financieros | Opiniones Diego Abreu",
+      "url": "https://www.youtube.com/watch?v=Z74EQnzYd3Y",
+      "uploadDate": "20250808",
+      "durationSeconds": 2340,
+      "state": "indexed",
+      "chunkCount": 35,
+      "wordCount": 7851
+    },
+    "5SjGtyo7__0": {
+      "videoId": "5SjGtyo7__0",
+      "title": "How we're scaling this new project from 0 to €50K/month [Chapter 1]",
+      "url": "https://www.youtube.com/watch?v=5SjGtyo7__0",
+      "uploadDate": "20250731",
+      "durationSeconds": 477,
+      "state": "indexed",
+      "chunkCount": 8,
+      "wordCount": 1585
+    },
+    "G2Upgg9YL0E": {
+      "videoId": "G2Upgg9YL0E",
+      "title": "COMO crear CONTENIDO en YOUTUBE para vender SERVICIOS e INFOPRODUCTOS",
+      "url": "https://www.youtube.com/watch?v=G2Upgg9YL0E",
+      "uploadDate": "20250728",
+      "durationSeconds": 738,
+      "state": "indexed",
+      "chunkCount": 11,
+      "wordCount": 2388
+    },
+    "9ML5TiyWsA0": {
+      "videoId": "9ML5TiyWsA0",
+      "title": "3 Systems to Reach 5 Figures (LinkedIn + Cold Email & Meta) | Diego Abreu Reviews",
+      "url": "https://www.youtube.com/watch?v=9ML5TiyWsA0",
+      "uploadDate": "20250715",
+      "durationSeconds": 2288,
+      "state": "indexed",
+      "chunkCount": 41,
+      "wordCount": 8131
+    },
+    "pR35UrsrSAM": {
+      "videoId": "pR35UrsrSAM",
+      "title": "How This LinkedIn Agency Generated €28,000 with €370 in Ads | Diego Abreu's Opinion",
+      "url": "https://www.youtube.com/watch?v=pR35UrsrSAM",
+      "uploadDate": "20250707",
+      "durationSeconds": 1342,
+      "state": "indexed",
+      "chunkCount": 23,
+      "wordCount": 5191
+    },
+    "KTrKHEGAV60": {
+      "videoId": "KTrKHEGAV60",
+      "title": "Mistakes everyone makes when creating ads in 2025 (part 2)",
+      "url": "https://www.youtube.com/watch?v=KTrKHEGAV60",
+      "uploadDate": "20250702",
+      "durationSeconds": 649,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1885
+    },
+    "zU_bbeRGdLo": {
+      "videoId": "zU_bbeRGdLo",
+      "title": "Cómo rebatir “tengo que consultarlo” y “voy a ver más opciones” (sin parecer agresivo)",
+      "url": "https://www.youtube.com/watch?v=zU_bbeRGdLo",
+      "uploadDate": "20250630",
+      "durationSeconds": 873,
+      "state": "indexed",
+      "chunkCount": 14,
+      "wordCount": 3087
+    },
+    "WcLUMYy_9AE": {
+      "videoId": "WcLUMYy_9AE",
+      "title": "Correcting my clients' ads in META (this is what's wrong)",
+      "url": "https://www.youtube.com/watch?v=WcLUMYy_9AE",
+      "uploadDate": "20250625",
+      "durationSeconds": 570,
+      "state": "indexed",
+      "chunkCount": 9,
+      "wordCount": 1839
+    },
+    "HnPWVzSWhDU": {
+      "videoId": "HnPWVzSWhDU",
+      "title": "Cómo Vendimos 1 Millón con Email Marketing [Estrategias, Correos, Herramientas y secuencias]",
+      "url": "https://www.youtube.com/watch?v=HnPWVzSWhDU",
+      "uploadDate": "20250618",
+      "durationSeconds": 2776,
+      "state": "indexed",
+      "chunkCount": 39,
+      "wordCount": 8416
+    },
+    "dghF-kKn9LM": {
+      "videoId": "dghF-kKn9LM",
+      "title": "9 out of 10 online businesses fail because they don't understand this phase.",
+      "url": "https://www.youtube.com/watch?v=dghF-kKn9LM",
+      "uploadDate": "20250611",
+      "durationSeconds": 797,
+      "state": "indexed",
+      "chunkCount": 13,
+      "wordCount": 2678
+    },
+    "ft01G3GQkek": {
+      "videoId": "ft01G3GQkek",
+      "title": "The EASY FORMULA for creating WINNING Facebook and YouTube Ads in 2025",
+      "url": "https://www.youtube.com/watch?v=ft01G3GQkek",
+      "uploadDate": "20250529",
+      "durationSeconds": 1279,
+      "state": "indexed",
+      "chunkCount": 15,
+      "wordCount": 3072
+    },
+    "2C1Mzb0WHoU": {
+      "videoId": "2C1Mzb0WHoU",
+      "title": "My Review of ANA IVARS and her event, the BEST and the WORST (I analyze her in-person funnel)",
+      "url": "https://www.youtube.com/watch?v=2C1Mzb0WHoU",
+      "uploadDate": "20250522",
+      "durationSeconds": 2400,
+      "state": "indexed",
+      "chunkCount": 34,
+      "wordCount": 7421
+    },
+    "RMwPM8KrAck": {
+      "videoId": "RMwPM8KrAck",
+      "title": "Correcting sales calls: this is how you lose customers without realizing it",
+      "url": "https://www.youtube.com/watch?v=RMwPM8KrAck",
+      "uploadDate": "20250513",
+      "durationSeconds": 1506,
+      "state": "indexed",
+      "chunkCount": 26,
+      "wordCount": 5264
+    },
+    "T1WLHV8kd7E": {
+      "videoId": "T1WLHV8kd7E",
+      "title": "I would have billed 5 times more in HALF THE TIME in my DIGITAL BUSINESSES if I hadn't failed at ...",
+      "url": "https://www.youtube.com/watch?v=T1WLHV8kd7E",
+      "uploadDate": "20250505",
+      "durationSeconds": 1507,
+      "state": "indexed",
+      "chunkCount": 27,
+      "wordCount": 4799
+    },
+    "L8OOU_zBMd8": {
+      "videoId": "L8OOU_zBMd8",
+      "title": "How to CUT YOUR COST PER LEAD IN HALF with COPY (Understanding Advanced Segmentation)",
+      "url": "https://www.youtube.com/watch?v=L8OOU_zBMd8",
+      "uploadDate": "20250408",
+      "durationSeconds": 692,
+      "state": "indexed",
+      "chunkCount": 15,
+      "wordCount": 2319
+    },
+    "AOrH_g8jzcw": {
+      "videoId": "AOrH_g8jzcw",
+      "title": "The Strategy, Ads, and Funnel We Used to Scale to 11K/Month | Diego Abreu and Felipe Prieto",
+      "url": "https://www.youtube.com/watch?v=AOrH_g8jzcw",
+      "uploadDate": "20250404",
+      "durationSeconds": 3269,
+      "state": "indexed",
+      "chunkCount": 51,
+      "wordCount": 11292
+    },
+    "9Fk7pK4FjPY": {
+      "videoId": "9Fk7pK4FjPY",
+      "title": "How to Generate 5 Figures a Month in the Therapy Industry - Diego Abreu and Iñaki Sanchez",
+      "url": "https://www.youtube.com/watch?v=9Fk7pK4FjPY",
+      "uploadDate": "20250330",
+      "durationSeconds": 1503,
+      "state": "indexed",
+      "chunkCount": 25,
+      "wordCount": 4769
+    },
+    "zKgYpW47ar4": {
+      "videoId": "zKgYpW47ar4",
+      "title": "The PROBLEM of FUNNELS on INSTAGRAM (What they hide from you and how to do it correctly)",
+      "url": "https://www.youtube.com/watch?v=zKgYpW47ar4",
+      "uploadDate": "20250310",
+      "durationSeconds": 813,
+      "state": "indexed",
+      "chunkCount": 16,
+      "wordCount": 2660
+    },
+    "fIvv1FVxjkE": {
+      "videoId": "fIvv1FVxjkE",
+      "title": "What EMAIL did I write to MONGE MALO to get him to donate thousands of euros to us? (I'll show you)",
+      "url": "https://www.youtube.com/watch?v=fIvv1FVxjkE",
+      "uploadDate": "20250227",
+      "durationSeconds": 1185,
+      "state": "indexed",
+      "chunkCount": 20,
+      "wordCount": 3927
+    },
+    "W0FTbGX5YpA": {
+      "videoId": "W0FTbGX5YpA",
+      "title": "How to SELL EASILY in SATURATED MARKETS",
+      "url": "https://www.youtube.com/watch?v=W0FTbGX5YpA",
+      "uploadDate": "20250205",
+      "durationSeconds": 1432,
+      "state": "indexed",
+      "chunkCount": 24,
+      "wordCount": 4330
+    },
+    "oQlfgGqrOnc": {
+      "videoId": "oQlfgGqrOnc",
+      "title": "I WRITE THE COLD EMAIL MY CLIENT USES TO BOOK SALES MEETINGS LIVE",
+      "url": "https://www.youtube.com/watch?v=oQlfgGqrOnc",
+      "uploadDate": "20250124",
+      "durationSeconds": 963,
+      "state": "indexed",
+      "chunkCount": 13,
+      "wordCount": 1990
+    },
+    "bLbskKGZSr0": {
+      "videoId": "bLbskKGZSr0",
+      "title": "Así MULTIPLICAMOS X4 los BENEFICIOS de un CURSO low-ticket (97€)  SIN ADS | Diego Abreu VA360",
+      "url": "https://www.youtube.com/watch?v=bLbskKGZSr0",
+      "uploadDate": "20250121",
+      "durationSeconds": 2554,
+      "state": "indexed",
+      "chunkCount": 38,
+      "wordCount": 7844
+    },
+    "crfdW1czaio": {
+      "videoId": "crfdW1czaio",
+      "title": "HOW TO COLD CALL (Don't make these 17 cold calling mistakes)",
+      "url": "https://www.youtube.com/watch?v=crfdW1czaio",
+      "uploadDate": "20250114",
+      "durationSeconds": 2100,
+      "state": "indexed",
+      "chunkCount": 36,
+      "wordCount": 6749
+    },
+    "wb9tgFqowcw": {
+      "videoId": "wb9tgFqowcw",
+      "title": "Why SMART PEOPLE are being DRIVEN OUT of DIGITAL BUSINESS (Benefit from this today)",
+      "url": "https://www.youtube.com/watch?v=wb9tgFqowcw",
+      "uploadDate": "20250107",
+      "durationSeconds": 1501,
+      "state": "indexed",
+      "chunkCount": 25,
+      "wordCount": 4784
+    },
+    "6V07c5qjILc": {
+      "videoId": "6V07c5qjILc",
+      "title": "7 MISTAKES in Your SALES FUNNEL That Are Costing You Money (and How to Fix Them)",
+      "url": "https://www.youtube.com/watch?v=6V07c5qjILc",
+      "uploadDate": "20241228",
+      "durationSeconds": 1127,
+      "state": "indexed",
+      "chunkCount": 18,
+      "wordCount": 3065
+    },
+    "iDwvjMIaY40": {
+      "videoId": "iDwvjMIaY40",
+      "title": "Como crecer una AGENCIA DE COLD EMAIL - 10.400€ en 30 DIAS enviando correos en frio | Diego Abreu",
+      "url": "https://www.youtube.com/watch?v=iDwvjMIaY40",
+      "uploadDate": "20241219",
+      "durationSeconds": 1613,
+      "state": "indexed",
+      "chunkCount": 24,
+      "wordCount": 4890
+    },
+    "CAU6saspOYM": {
+      "videoId": "CAU6saspOYM",
+      "title": "How to Create an MVP to Validate Your Idea and Launch a High-Ticket Offer",
+      "url": "https://www.youtube.com/watch?v=CAU6saspOYM",
+      "uploadDate": "20241216",
+      "durationSeconds": 1526,
+      "state": "indexed",
+      "chunkCount": 24,
+      "wordCount": 4198
+    },
+    "teiR4-hNNZ8": {
+      "videoId": "teiR4-hNNZ8",
+      "title": "Scaling High Ticket Ads with Facebook Ads and the Facebook Group Funnel - Diego Abreu & Pau Escrig",
+      "url": "https://www.youtube.com/watch?v=teiR4-hNNZ8",
+      "uploadDate": "20241118",
+      "durationSeconds": 2815,
+      "state": "indexed",
+      "chunkCount": 43,
+      "wordCount": 9640
+    },
+    "UF9tvJfLWdE": {
+      "videoId": "UF9tvJfLWdE",
+      "title": "How to create a LEAD MAGNET for your FUNNEL (ideas, types, and examples)",
+      "url": "https://www.youtube.com/watch?v=UF9tvJfLWdE",
+      "uploadDate": "20241113",
+      "durationSeconds": 1378,
+      "state": "indexed",
+      "chunkCount": 21,
+      "wordCount": 3884
+    },
+    "O9Vjjal7SgM": {
+      "videoId": "O9Vjjal7SgM",
+      "title": "How to get people with MONEY on your HIGH TICKET sales calls with Facebook Ads",
+      "url": "https://www.youtube.com/watch?v=O9Vjjal7SgM",
+      "uploadDate": "20241102",
+      "durationSeconds": 971,
+      "state": "indexed",
+      "chunkCount": 16,
+      "wordCount": 2827
+    },
+    "rMFIEIA6NmY": {
+      "videoId": "rMFIEIA6NmY",
+      "title": "How to Reach 10K as a Nutritionist Using Google My Business and WhatsApp | Diego Abreu Reviews",
+      "url": "https://www.youtube.com/watch?v=rMFIEIA6NmY",
+      "uploadDate": "20241022",
+      "durationSeconds": 1106,
+      "state": "indexed",
+      "chunkCount": 17,
+      "wordCount": 3328
+    },
+    "2pRocF_fsC8": {
+      "videoId": "2pRocF_fsC8",
+      "title": "Facturabamos 120k/mes con servicios y colapsamos por estos errores que puedes evitar",
+      "url": "https://www.youtube.com/watch?v=2pRocF_fsC8",
+      "uploadDate": "20241013",
+      "durationSeconds": 855,
+      "state": "indexed",
+      "chunkCount": 17,
+      "wordCount": 2608
+    },
+    "Gd0tlEJsSZA": {
+      "videoId": "Gd0tlEJsSZA",
+      "title": "Facebook Group Funnel | The funnel we used to generate $32K with $1,042 in 45 days.",
+      "url": "https://www.youtube.com/watch?v=Gd0tlEJsSZA",
+      "uploadDate": "20240919",
+      "durationSeconds": 564,
+      "state": "indexed",
+      "chunkCount": 12,
+      "wordCount": 1930
+    },
+    "pdd0z9Cn9kQ": {
+      "videoId": "pdd0z9Cn9kQ",
+      "title": "LO QUE NO TE CUENTAN SOBRE SUS CURSOS ONLINE LOS NUEVOS EMPRENDEDORES",
+      "url": "https://www.youtube.com/watch?v=pdd0z9Cn9kQ",
+      "uploadDate": "20240906",
+      "durationSeconds": 2595,
+      "state": "indexed",
+      "chunkCount": 42,
+      "wordCount": 8317
+    },
+    "lhuympNwEdQ": {
+      "videoId": "lhuympNwEdQ",
+      "title": "The ONLY CONTENT you need to create to SELL with your online service BUSINESS",
+      "url": "https://www.youtube.com/watch?v=lhuympNwEdQ",
+      "uploadDate": "20240826",
+      "durationSeconds": 2216,
+      "state": "indexed",
+      "chunkCount": 35,
+      "wordCount": 6840
+    },
+    "CSd1_PruP9w": {
+      "videoId": "CSd1_PruP9w",
+      "title": "How to reach 5 FIGURES with your ONLINE BUSINESS (templates and tools included)",
+      "url": "https://www.youtube.com/watch?v=CSd1_PruP9w",
+      "uploadDate": "20240816",
+      "durationSeconds": 1590,
+      "state": "indexed",
+      "chunkCount": 27,
+      "wordCount": 5096
+    },
+    "2Fmn-SDOQMo": {
+      "videoId": "2Fmn-SDOQMo",
+      "title": "3 STRATEGIES to GET CLIENTS WITHOUT spending on ADS | High Ticket ORGANIC Prospecting |",
+      "url": "https://www.youtube.com/watch?v=2Fmn-SDOQMo",
+      "uploadDate": "20240721",
+      "durationSeconds": 2289,
+      "state": "indexed",
+      "chunkCount": 33,
+      "wordCount": 6935
+    },
+    "Rlv8HkujVgw": {
+      "videoId": "Rlv8HkujVgw",
+      "title": "Stop Using VSL Video Funnels to Sell Your Online Services in 2024 | A More Effective Funnel",
+      "url": "https://www.youtube.com/watch?v=Rlv8HkujVgw",
+      "uploadDate": "20240709",
+      "durationSeconds": 809,
+      "state": "indexed",
+      "chunkCount": 12,
+      "wordCount": 2337
+    },
+    "_YqDtFT-OIo": {
+      "videoId": "_YqDtFT-OIo",
+      "title": "What Is the Best Sales Funnel for High Ticket Sales? | Complete Guide 2024",
+      "url": "https://www.youtube.com/watch?v=_YqDtFT-OIo",
+      "uploadDate": "20240621",
+      "durationSeconds": 894,
+      "state": "indexed",
+      "chunkCount": 17,
+      "wordCount": 2856
+    },
+    "b8ol9TbzW8E": {
+      "videoId": "b8ol9TbzW8E",
+      "title": "How to Build an IRRESISTIBLE OFFER with ARTIFICIAL INTELLIGENCE to Sell HIGH TICKET Services",
+      "url": "https://www.youtube.com/watch?v=b8ol9TbzW8E",
+      "uploadDate": "20240617",
+      "durationSeconds": 878,
+      "state": "indexed",
+      "chunkCount": 15,
+      "wordCount": 2623
+    },
+    "da0mXuz7xAc": {
+      "videoId": "da0mXuz7xAc",
+      "title": "LOCAL BUSINESS Marketing - Strategies to sell more with INSTAGRAM and WHATSAPP in 2024",
+      "url": "https://www.youtube.com/watch?v=da0mXuz7xAc",
+      "uploadDate": "20240211",
+      "durationSeconds": 776,
+      "state": "indexed",
+      "chunkCount": 12,
+      "wordCount": 2450
+    },
+    "ACyX_fc89AY": {
+      "videoId": "ACyX_fc89AY",
+      "title": "Facebook requires us to always have expanded detailed segmentation | How to test in 2024",
+      "url": "https://www.youtube.com/watch?v=ACyX_fc89AY",
+      "uploadDate": "20211111",
+      "durationSeconds": 356,
+      "state": "indexed",
+      "chunkCount": 5,
+      "wordCount": 1005
+    }
+  },
+  "stats": {
+    "videoCount": 85,
+    "excludedCount": 0,
+    "indexedCount": 83,
+    "noCaptionsCount": 2,
+    "failedCount": 0,
+    "pendingCount": 0,
+    "chunkCount": 1765,
+    "totalWords": 369188,
+    "medianWordsPerMinute": 192,
+    "firstUpload": "20211111",
+    "lastUpload": "20261013",
+    "uploadsPerMonth": [
+      {
+        "month": "2021111",
+        "videos": 1
+      },
+      {
+        "month": "2024021",
+        "videos": 1
+      },
+      {
+        "month": "2024061",
+        "videos": 1
+      },
+      {
+        "month": "2024062",
+        "videos": 1
+      },
+      {
+        "month": "2024070",
+        "videos": 1
+      },
+      {
+        "month": "2024072",
+        "videos": 1
+      },
+      {
+        "month": "2024081",
+        "videos": 1
+      },
+      {
+        "month": "2024082",
+        "videos": 1
+      },
+      {
+        "month": "2024090",
+        "videos": 1
+      },
+      {
+        "month": "2024091",
+        "videos": 1
+      },
+      {
+        "month": "2024101",
+        "videos": 1
+      },
+      {
+        "month": "2024102",
+        "videos": 1
+      },
+      {
+        "month": "2024110",
+        "videos": 1
+      },
+      {
+        "month": "2024111",
+        "videos": 2
+      },
+      {
+        "month": "2024121",
+        "videos": 2
+      },
+      {
+        "month": "2024122",
+        "videos": 1
+      },
+      {
+        "month": "2025010",
+        "videos": 1
+      },
+      {
+        "month": "2025011",
+        "videos": 1
+      },
+      {
+        "month": "2025012",
+        "videos": 2
+      },
+      {
+        "month": "2025020",
+        "videos": 1
+      },
+      {
+        "month": "2025022",
+        "videos": 1
+      },
+      {
+        "month": "2025031",
+        "videos": 1
+      },
+      {
+        "month": "2025033",
+        "videos": 1
+      },
+      {
+        "month": "2025040",
+        "videos": 2
+      },
+      {
+        "month": "2025050",
+        "videos": 1
+      },
+      {
+        "month": "2025051",
+        "videos": 1
+      },
+      {
+        "month": "2025052",
+        "videos": 2
+      },
+      {
+        "month": "2025061",
+        "videos": 2
+      },
+      {
+        "month": "2025062",
+        "videos": 1
+      },
+      {
+        "month": "2025063",
+        "videos": 1
+      },
+      {
+        "month": "2025070",
+        "videos": 2
+      },
+      {
+        "month": "2025071",
+        "videos": 1
+      },
+      {
+        "month": "2025072",
+        "videos": 1
+      },
+      {
+        "month": "2025073",
+        "videos": 1
+      },
+      {
+        "month": "2025080",
+        "videos": 1
+      },
+      {
+        "month": "2025081",
+        "videos": 2
+      },
+      {
+        "month": "2025090",
+        "videos": 1
+      },
+      {
+        "month": "2025091",
+        "videos": 1
+      },
+      {
+        "month": "2025092",
+        "videos": 1
+      },
+      {
+        "month": "2025101",
+        "videos": 2
+      },
+      {
+        "month": "2025102",
+        "videos": 1
+      },
+      {
+        "month": "2025110",
+        "videos": 1
+      },
+      {
+        "month": "2025111",
+        "videos": 3
+      },
+      {
+        "month": "2025112",
+        "videos": 1
+      },
+      {
+        "month": "2025120",
+        "videos": 2
+      },
+      {
+        "month": "2025121",
+        "videos": 1
+      },
+      {
+        "month": "2026012",
+        "videos": 3
+      },
+      {
+        "month": "2026020",
+        "videos": 2
+      },
+      {
+        "month": "2026021",
+        "videos": 1
+      },
+      {
+        "month": "2026022",
+        "videos": 1
+      },
+      {
+        "month": "2026031",
+        "videos": 1
+      },
+      {
+        "month": "2026032",
+        "videos": 1
+      },
+      {
+        "month": "2026040",
+        "videos": 1
+      },
+      {
+        "month": "2026041",
+        "videos": 1
+      },
+      {
+        "month": "2026042",
+        "videos": 1
+      },
+      {
+        "month": "2026050",
+        "videos": 1
+      },
+      {
+        "month": "2026051",
+        "videos": 1
+      },
+      {
+        "month": "2026060",
+        "videos": 1
+      },
+      {
+        "month": "2026061",
+        "videos": 3
+      },
+      {
+        "month": "2026070",
+        "videos": 2
+      },
+      {
+        "month": "2026071",
+        "videos": 1
+      },
+      {
+        "month": "2026072",
+        "videos": 1
+      },
+      {
+        "month": "2026092",
+        "videos": 1
+      },
+      {
+        "month": "2026100",
+        "videos": 1
+      },
+      {
+        "month": "2026101",
+        "videos": 1
+      }
+    ],
+    "recurringPhrases": [
+      {
+        "phrase": "es lo que",
+        "videoCount": 73,
+        "occurrences": 345
+      },
+      {
+        "phrase": "me explico y",
+        "videoCount": 68,
+        "occurrences": 323
+      },
+      {
+        "phrase": "lo que te",
+        "videoCount": 64,
+        "occurrences": 183
+      },
+      {
+        "phrase": "te voy a",
+        "videoCount": 63,
+        "occurrences": 175
+      },
+      {
+        "phrase": "todo el mundo",
+        "videoCount": 62,
+        "occurrences": 197
+      },
+      {
+        "phrase": "la gente que",
+        "videoCount": 60,
+        "occurrences": 156
+      },
+      {
+        "phrase": "un montón de",
+        "videoCount": 60,
+        "occurrences": 150
+      },
+      {
+        "phrase": "a mí me",
+        "videoCount": 59,
+        "occurrences": 167
+      },
+      {
+        "phrase": "todo lo que",
+        "videoCount": 58,
+        "occurrences": 148
+      },
+      {
+        "phrase": "de lo que",
+        "videoCount": 58,
+        "occurrences": 134
+      },
+      {
+        "phrase": "que tienes que",
+        "videoCount": 56,
+        "occurrences": 126
+      },
+      {
+        "phrase": "no sé si",
+        "videoCount": 53,
+        "occurrences": 284
+      },
+      {
+        "phrase": "voy a explicar",
+        "videoCount": 53,
+        "occurrences": 124
+      },
+      {
+        "phrase": "la mayoría de",
+        "videoCount": 53,
+        "occurrences": 114
+      },
+      {
+        "phrase": "te va a",
+        "videoCount": 52,
+        "occurrences": 149
+      },
+      {
+        "phrase": "qué es lo",
+        "videoCount": 52,
+        "occurrences": 127
+      },
+      {
+        "phrase": "lo primero que",
+        "videoCount": 52,
+        "occurrences": 96
+      },
+      {
+        "phrase": "me explico es",
+        "videoCount": 51,
+        "occurrences": 98
+      },
+      {
+        "phrase": "que la gente",
+        "videoCount": 50,
+        "occurrences": 103
+      },
+      {
+        "phrase": "lo que me",
+        "videoCount": 50,
+        "occurrences": 103
+      }
+    ]
+  }
+}

@@ -47,15 +47,23 @@ Lead magnets should be high quality and easy to consume. Very long courses can d
 - case studies,
 - communities / exclusive groups.
 
-## Diego's preferred characteristics
+## Diego's preferred characteristics & 2026 DFY vs. DWY Correction
 
-He especially favors lead magnets that are:
+### Baseline preference (DWY / Consulting / Low-Ticket)
+In earlier 2024 material (`UF9tvJfLWdE`), Diego favored lead magnets that are:
 
 - actionable,
 - easy to consume,
 - capable of giving a quick tangible result or insight.
 
-Tools, calculators, checklists, and other immediately usable assets fit this well.
+Tools, calculators, checklists, and immediately usable templates fit well **when selling DWY (consulting/coaching) or DIY**, where the buyer wants to implement with your guidance.
+
+### September 2026 Correction for Done For You (DFY) Services
+In *How to choose the right lead magnet* (`EW3wmQi5_Tc`), Diego explicitly corrects a common DFY mistake when reviewing a client's plug-and-play Notion database and full script-writing Claude Skill:
+
+- **Do NOT give plug-and-play execution deliverables for DFY:** If you give a complete template pack, 30 ready-to-fill ideas, or an AI skill that writes the whole deliverable, you attract **DWY/DIY buyers** who want to execute it themselves—even if the asset is brilliant.
+- **Give your mental model and reasoning instead:** For DFY services, show *how you think and analyze* why a specific client asset or case worked (e.g., breaking down 4–5 winning pieces and explaining the underlying decision logic, or offering a diagnostic/critique lens rather than a full execution generator).
+- **Core rule:** DFY buyers are not looking to learn how to make the decisions themselves; they want proof that **you** make better decisions than they do and understand **why**.
 
 ## Minicourse use case
 
@@ -80,8 +88,8 @@ Diego warns against blindly publishing the first AI-generated output as the bran
 
 1. What are we selling: DFY, DWY, DIY?
 2. How much delivery load does a new customer create?
-3. Does this asset attract the actual buyer of the offer?
-4. Can it be consumed quickly?
-5. Is it actionable?
-6. Does it produce a tangible insight/result?
-7. Does it delay the purchase unnecessarily?
+3. If **DFY**, does the asset demonstrate *how we think/decide* (case breakdown, diagnostic) rather than handing over plug-and-play execution tools that attract DIY/DWY prospects?
+4. Does this asset attract the actual buyer of the offer?
+5. Can it be consumed quickly without delaying the sales call?
+6. Is it human-crafted/reviewed rather than raw AI output?
+7. Does it produce a tangible insight/result?

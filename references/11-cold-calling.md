@@ -283,3 +283,13 @@ observable mistake, practice the corresponding skill, and check later calls
 for improvement. For a trainer or sales lead, assess whether they can diagnose
 a call and teach another seller what to change. See
 [Module 7](07-scaling-operations.md) for hiring and onboarding implications.
+
+---
+
+## 2026 SDR / Setter Cold-Calling Updates (`xC9CuUAvGM8`, Jun 2026)
+
+In live call reviews with SDRs/setters calling inbound lead-magnet requests (`How Your SDRs/Setters Should Cold Call to Reach $1M ARR`), Diego adds three specific execution rules:
+
+1. **Follow the prospect's thread instead of forcing a scripted “volantazo”:** when a lead says they want to scale, immediately ask *current revenue* and *target revenue* (or traffic vs. conversion bottleneck) rather than reading irrelevant housekeeping lines (like *"you'll receive automated WhatsApp messages"*).
+2. **Never auto-disqualify prospects working with a competitor:** someone who paid €10k–€12k for a competing consultancy and still downloaded your lead magnet has high awareness and proven willingness to pay. Ask how long remains on their current agreement, confirm whether they are certain about renewing, and book a short diagnostic call (or lock launch/current pricing for when their contract ends).
+3. **Avoid creating artificial friction:** diagnose whether the blocker is traffic (organic vs. ads) or conversion and guide directly into a specific 1-on-1 review of their store/funnel rather than reciting rigid script blocks.

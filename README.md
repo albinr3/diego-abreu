@@ -1,36 +1,87 @@
-# Diego Service Business Growth System — Skill & Slash Command
+# Diego Abreu — Conversational Mentor & Service Business Growth System
 
-Skill modular basada en los marcos de trabajo y metodología de negocio de **Diego Abreu**, diseñada para diagnosticar, optimizar y escalar negocios de servicios (agencias, consultorías, coaching, servicios DFY/DWY).
+Skill modular y **100% autocontenida** basada en los marcos de trabajo, mentalidad y forma de hablar de **Diego Abreu (`@diegoabreu_`)**, diseñada tanto para **conversar directamente con su criterio y voz** como para diagnosticar y escalar negocios de servicios online (agencias, consultorías, coaching, servicios DFY/DWY y ofertas high-ticket).
 
-Actúa de forma nativa mediante el comando slash **`/diego`** en entornos de programación asistida por IA compatibles con la especificación **AgentSkills / Codex / Antigravity**.
+Actúa mediante el comando slash **`/diego`** o pidiendo hablar directamente con Diego en el chat. Incluye tanto los **14 módulos curados (`references/`)** como el **Brain completo de 83 videos (`brain/`)** y su buscador local sin dependencias (`scripts/search_brain.py`), por lo que **funciona nada más clonar el repositorio sin necesidad de instalar ningún MCP**.
+
+---
+
+## Modos de Uso
+
+1. **Modo Conversacional ("Habla con Diego") — Por defecto:**
+   - `/diego tengo una agencia de automatizaciones pero me llegan leads sin dinero, ¿qué fallo?`
+   - `/diego ¿qué opinas de hacer contenido viral para vender consultoría B2B?`
+   - `/diego hagamos roleplay: soy un prospecto y te digo que tengo que consultarlo con mi socio`
+   - Responde en primera persona con el criterio, preguntas de diagnóstico, pensamiento en grises y estilo directo de Diego Abreu, buscando pasajes y citas reales de sus 83 videos cuando hace falta.
+2. **Modo Auditoría Estructurada (`/diego audit` o pidiendo un informe formal):**
+   - `/diego audit Analiza este embudo VSL + landing para mi oferta B2B de 4,000 €`
+   - Entrega un análisis objetivo en 5 bloques (*Diagnosis*, *Recommended move*, *Why it fits*, *Execution*, *Risk / weak point*) manteniendo separación estricta entre marco fuente, inferencia y conocimiento externo.
 
 ---
 
 ## Estructura del paquete
 
-- `SKILL.md` — Archivo principal con metadata y directivas de activación para el comando `/diego`.
-- `references/` — Módulos de consulta estructurados:
+- `SKILL.md` — Archivo principal con metadata, modos de operación y reglas de enrutamiento para `/diego`.
+- `brain/` — Copia portátil del Brain de `@diegoabreu_` (83 de 85 videos indexados, 1,765 pasajes, 369,188 palabras hasta `2026-10-13`, ~2.29 MB en total):
+  - `chunks.json` — Corpus completo de pasajes con marca de tiempo y enlace a cada segundo de YouTube.
+  - `manifest.json` — Catálogo de videos, fechas, duraciones y estado de indexación.
+  - `profile.md` — Perfil consolidado del creador (voz, argumentos recurrentes y evolución 2024 → 2026 con citas `[MM:SS]`).
+- `scripts/search_brain.py` — Buscador local BM25 en Python estándar (cero dependencias externas) para consultar `brain/chunks.json` sin instalar MCP.
+- `references/` — Módulos de consulta estructurados (`00` a `13`):
   - `00-core-system.md` — Principios y lógica transversal.
-  - `01-content-strategy.md` — Estrategia de contenido (largo de nutrición + corto de descubrimiento).
-  - `02-funnel-selection.md` — Criterios de selección de funnels según madurez y conciencia.
-  - `03-lead-magnets.md` — Diseño de imanes de prospectos como filtro para DFY.
-  - `04-offer-creation.md` — Creación de ofertas de alto valor y equilibrio DFY/DWY/DIY.
-  - `05-email-marketing.md` — Secuencias de bienvenida, nutrición y venta.
-  - `06-high-ticket-sales.md` — Estructura de llamada de venta y manejo de objeciones raíz.
-  - `07-scaling-operations.md` — Escalado de procesos, margen, capacidad y SOPs.
+  - `01-content-strategy.md` — Estrategia de contenido, YouTube obligatorio y matriz Viral vs. Nicho.
+  - `02-funnel-selection.md` — Matriz de los 6 funnels y criterios según madurez y conciencia.
+  - `03-lead-magnets.md` — Red vs. filtro y regla 2026 para servicios DFY (*reflexión vs. accionable*).
+  - `04-offer-creation.md` — Creación de ofertas, anichamiento por vehículo, servicios de IA y venta sin prueba social.
+  - `05-email-marketing.md` — Secuencias de bienvenida, validación, entregabilidad y nutrición.
+  - `06-high-ticket-sales.md` — Estructura de llamada, marco y estructura de poder, `11-4-7` y objeciones raíz.
+  - `07-scaling-operations.md` — Escalado, micro-SOPs, *Alemania vs. Brasil* y las 9 claves de selección de personas.
   - `08-waitlist-strategy.md` — Compresión de demanda y listas de espera con escasez real.
   - `09-offer-gpt-engine.md` — Motor paso a paso de investigación y oferta.
-  - `10-paid-media-andromeda.md` — Publicidad, portfolios creativos y ventanas de conversión.
-  - `11-cold-calling.md` — Llamadas en frío, acceso al decisor, guiones y agendado de reuniones.
-- `sources/` — Transcripciones y descripciones de las fuentes; sus limitaciones se indican en los módulos.
+  - `10-paid-media-andromeda.md` — Fórmula creativa 2025–2026, filtros en copy/landing, trampa del CPL barato y portafolios creativos.
+  - `11-cold-calling.md` — Llamadas en frío, SDR/setters sobre leads entrantes y agendado de reuniones.
+  - `12-youtube-brain-2025-2026.md` — Síntesis ejecutiva en español de las evoluciones 2025–2026 del canal.
+  - `13-persona-voice-and-brain-mcp.md` — Guía de voz conversacional y protocolo de consulta al Brain (`search_brain.py` o MCP).
+- `sources/` — Transcripciones y descripciones originales base.
 
-El módulo de llamadas en frío se basa en `sources/11-cold-calling-transcript.txt`
-y `sources/11-cold-calling-continuation-transcript.txt`. La segunda parte completa
-el corte de la primera y llega al cierre del video: añade el uso del nombre del
-prospecto, el punto 17 sobre precios y la formación de vendedores. El módulo
-separa las enseñanzas de Diego de las adaptaciones prácticas y señala las
-inconsistencias de numeración y cifras del ejemplo de fijo más participación
-en beneficios.
+---
+
+## ¿Hace falta instalar `youtube-knowledge` MCP?
+
+**No es obligatorio.** Con solo clonar este repositorio ya funciona todo:
+- Las referencias (`references/00`–`13`) y `brain/profile.md` funcionan con cualquier agente o incluso en ChatGPT sin código extra.
+- La búsqueda profunda en los 1,765 pasajes funciona localmente con `python scripts/search_brain.py "<consulta>"` usando Python 3 estándar (sin `pip install` ni acceso a internet).
+
+### Cuándo sí conviene instalar `youtube-knowledge-mcp` (Opcional)
+Instala el servidor MCP `youtube-knowledge-mcp` únicamente si quieres usar `ask_brain` directamente como herramienta MCP o **sincronizar videos nuevos** que Diego suba después de octubre de 2026:
+
+1. **Instala el servidor MCP** (requiere Node.js; si vas a descargar videos nuevos con `build_brain` también `yt-dlp` / `ffmpeg` según el paquete):
+   ```bash
+   npm install -g youtube-knowledge-mcp
+   ```
+2. **Agrégalo a tu `mcp_config.json`** (Antigravity / Cursor / Claude):
+   ```json
+   {
+     "mcpServers": {
+       "youtube-knowledge": {
+         "command": "youtube-knowledge-mcp",
+         "disabled": false
+       }
+     }
+   }
+   ```
+3. **Importa el Brain ya incluido en este repo** para no esperar a descargar los 83 videos desde cero:
+   - **Windows (PowerShell):**
+     ```powershell
+     New-Item -ItemType Directory -Force -Path "$HOME\.youtube-knowledge\brains\UCEXTlQdYOYzQ6k2GAUF0I5Q"
+     Copy-Item -Path "brain\*" -Destination "$HOME\.youtube-knowledge\brains\UCEXTlQdYOYzQ6k2GAUF0I5Q\" -Force
+     ```
+   - **macOS / Linux:**
+     ```bash
+     mkdir -p ~/.youtube-knowledge/brains/UCEXTlQdYOYzQ6k2GAUF0I5Q
+     cp brain/* ~/.youtube-knowledge/brains/UCEXTlQdYOYzQ6k2GAUF0I5Q/
+     ```
+4. *(Opcional)* Para traer videos posteriores, ejecuta la herramienta MCP `build_brain` con `channel: "https://www.youtube.com/@diegoabreu_"`, `language: "es"`, `maxVideos: 500`.
 
 ---
 
@@ -39,56 +90,45 @@ en beneficios.
 ### 1. En Google Antigravity IDE
 
 #### Instalación Global (Recomendado - Disponible en todos tus proyectos):
-Copia la carpeta como `diego` en tu directorio de configuración de Gemini/Antigravity:
+Clona o copia la carpeta como `diego` en tu directorio global de skills:
 
 - **Windows (PowerShell):**
   ```powershell
-  Copy-Item -Path "diego-service-business-skill" -Destination "$HOME\.gemini\config\skills\diego" -Recurse -Force
+  git clone https://github.com/albinr3/diego-abreu.git "$HOME\.gemini\config\skills\diego"
   ```
 - **macOS / Linux:**
   ```bash
   mkdir -p ~/.gemini/config/skills
-  cp -R diego-service-business-skill ~/.gemini/config/skills/diego
+  git clone https://github.com/albinr3/diego-abreu.git ~/.gemini/config/skills/diego
   ```
 
 #### Instalación local en un repositorio/proyecto:
-Copia la carpeta dentro de `.agents/skills/diego` en la raíz del proyecto:
 ```bash
 mkdir -p .agents/skills
-cp -R diego-service-business-skill .agents/skills/diego
+git clone https://github.com/albinr3/diego-abreu.git .agents/skills/diego
 ```
 
-> **Importante en Antigravity:** Tras instalar la skill, recarga la ventana del IDE (**`Ctrl + Shift + P`** -> **`Developer: Reload Window`**) para que indexe el nuevo comando `/diego` en el menú autocompletar.
+> **Importante en Antigravity:** Tras instalar o actualizar la skill, recarga la ventana del IDE (**`Ctrl + Shift + P`** -> **`Developer: Reload Window`**) para refrescar el índice del comando `/diego`.
 
 ---
 
 ### 2. En OpenAI Codex
 
-#### Instalación Global:
 ```bash
 mkdir -p ~/.codex/skills
-cp -R diego-service-business-skill ~/.codex/skills/diego
+git clone https://github.com/albinr3/diego-abreu.git ~/.codex/skills/diego
 ```
 *(También compatible en `~/.agents/skills/diego`)*
 
-#### Uso en Codex:
-Puedes invocarlo directamente en el prompt con:
-```text
-$diego Diagnostica el funnel de mi agencia
-```
-o
-```text
-/diego Ayúdame a estructurar una oferta de alto valor
-```
+Invócalo en el prompt con `$diego` o `/diego`.
 
 ---
 
 ### 3. En Cursor / Claude Code / VS Code Copilot / OpenClaw
 
-Copia la carpeta en la ruta estándar de habilidades de agente:
 ```bash
-mkdir -p .agents/skills/diego
-cp -R diego-service-business-skill/* .agents/skills/diego/
+mkdir -p .agents/skills
+git clone https://github.com/albinr3/diego-abreu.git .agents/skills/diego
 ```
 Escribe `/diego` o menciona la skill en el chat para activarla.
 
@@ -96,24 +136,17 @@ Escribe `/diego` o menciona la skill en el chat para activarla.
 
 ### 4. En ChatGPT (Custom GPT)
 
-Si deseas usarlo en ChatGPT Plus:
 1. Crea un nuevo **Custom GPT**.
-2. Pega el contenido de `SKILL.md` en la casilla **Instructions**.
-3. Sube los archivos de la carpeta `references/` en la sección **Knowledge**.
-4. Nombra el GPT: *Service Business Growth Advisor — Diego Framework*.
+2. Pega el contenido de `SKILL.md` en **Instructions**.
+3. Sube los archivos de `references/` y `brain/profile.md` (y opcionalmente `brain/chunks.json`) en **Knowledge**.
 
 ---
 
 ## Ejemplos de uso con `/diego`
 
-Al escribir `/diego`, el agente aplica la secuencia diagnóstica y consulta los módulos correspondientes:
-
-- `/diego Analiza mi negocio y dime cuál debería ser mi siguiente cuello de botella.`
-- `/diego ¿Qué funnel usarías para una oferta de $3,000 en el nicho B2B y por qué?`
-- `/diego Diseña un lead magnet que funcione como filtro para mi servicio Done-For-You.`
-- `/diego Audita esta oferta por sellability (facilidad de venta) y deliverability (cumplimiento).`
-- `/diego Diseña la secuencia de nurturing y bienvenida por email para esta oferta.`
-- `/diego Cómo manejar la objeción de 'es muy caro' o 'tengo que hablarlo con mi socio' sin hacer descuentos.`
-- `/diego Crea un guion de llamada en frío para agendar reuniones con dueños de clínicas y manejar "mándame un correo".`
-- `/diego Audita este guion de prospección: indica en qué etapa se atasca y cómo mejorarlo.`
-- `/diego Estamos al 100% de capacidad de clientes. ¿Cómo preparar las operaciones antes de contratar?`
+- `/diego Analiza mi negocio y dime cuál es mi siguiente cuello de botella.`
+- `/diego Tengo una agencia DFY de automatizaciones, ¿qué lead magnet debería usar?`
+- `/diego ¿Qué embudo usarías para una oferta de 3,000 € en B2B alto y por qué?`
+- `/diego Acabo de empezar y no tengo testimonios, ¿trabajo gratis para conseguirlos?`
+- `/diego Hagamos roleplay: soy el prospecto y te digo que es muy caro / tengo que consultarlo con mi socio.`
+- `/diego audit Audita este embudo VSL + landing + secuencia de email y dame el plan de acción.`

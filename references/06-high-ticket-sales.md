@@ -124,8 +124,9 @@ confirm that solving that specific issue would cause the prospect to move forwar
 ## Sales-call audit checklist
 
 - Is the environment focused?
-- Is the pitch concise?
+- Is the pitch concise and free of technical jargon?
 - Is it personalized to discovery?
+- Did the seller calibrate unrealistic expectations and establish frame/power structure?
 - Is the seller maintaining structure?
 - Is vocal delivery clear?
 - Is praise genuine/specific?
@@ -135,3 +136,20 @@ confirm that solving that specific issue would cause the prospect to move forwar
 - Are questions used instead of speeches?
 - Are concessions conditional on resolving the true barrier?
 - Are stages kept separate?
+
+---
+
+## 2025–2026 Additions (Frame, Power Structure & Pipeline Recovery)
+
+### Frame and Power Structure (`OzGeV9BK_ZQ`, Oct 2026)
+- **Invert the power dynamic:** prospects book calls because they have a problem they could not solve on their own. Stop acting as if the prospect is doing you a favor.
+- **Hard expectation calibration:** when a prospect demands unrealistic jumps (e.g., stuck at €20k/month for 3 years and asking for €100k/month in 6 months), calmly call it out during discovery and set a credible first milestone (e.g., €35k/month).
+- **Responsibility & consequence questions (“El fuerte ahora soy yo”):** ask why results are slipping, what responsibility they bear, and what happens if they fail to fix it (e.g., laying off staff, losing to younger competitors) until they explicitly recognize they lack the answer—shifting the power balance before pitching.
+
+### Zero Jargon in the Pitch (`OzGeV9BK_ZQ`)
+- Remove internal or technical terminology (*lead score*, *follow-up automation*, tool internals) that forces prospects to think too hard or feel overwhelmed. Explain the solution simply enough for a 5-year-old and tie every point strictly to what came up in discovery.
+
+### 11-4-7 Omnichannel Pre-Call Warm-Up & Pipeline Discipline
+- **11-4-7 rule (`OzGeV9BK_ZQ`):** surround prospects with ~11 touchpoints across 4 platforms over 7 days (organic, paid, LinkedIn, email) so sales calls never start completely cold.
+- **Do not disqualify competitor clients (`xC9CuUAvGM8`):** prospects already paying a high-ticket competitor prove awareness and willingness to pay; ask when their commitment ends and position a diagnostic call or price-lock before renewal.
+- **Recovering lost calls (`FBeyUCtB13U`):** audit and actively recover stalled or mishandled calls from the sales team rather than only buying more top-of-funnel leads.

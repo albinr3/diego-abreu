@@ -64,3 +64,12 @@ podcast transcript, not a claim about universal platform delivery behavior.
 ## Important source-vs-inference rule
 
 The files in this skill summarize Diego's stated system. Any recommendation that extends beyond them should be identified as an inference or external recommendation.
+
+## 2025–2026 Cross-Module Evolutions (From `@diegoabreu_` Brain)
+
+- **Think in grays (“casi todo es un depende”):** reject binary advice across content, funnels, and pricing (`U6gsLpY-66o`).
+- **DFY vs. DWY lead-magnet inversion (Sep 2026):** for DFY offers, demonstrate how you think/diagnose rather than handing out plug-and-play execution tools that attract DIY/DWY buyers (`EW3wmQi5_Tc`; see `03-lead-magnets.md`).
+- **Vehicle + quantitative niching:** avoid locking horizontal services into a narrow vertical when quantitative qualification criteria work better (`z6Ql009xyBk`; see `04-offer-creation.md`).
+- **Frame, power structure & no free work:** replace free testimonial work with honesty + launch pricing + risk reversal + third-party methodology (`ujkjFS6Md3Q`), and establish authority via expectation calibration and consequence questions (`OzGeV9BK_ZQ`; see `06-high-ticket-sales.md`).
+- **Systems (“Alemania”) over superstars (“Brasil”):** build modular micro-SOPs and select energy-giving, ownership-driven teammates/partners (`hE35vCcZ-B0`, `TZ1jIByzooE`; see `07-scaling-operations.md`).
+- **Creative formula & downstream economics:** 90% creative / 80% hook+problem, explicit quantitative filters in ads/landings, and never optimize for cheap CPL (`ft01G3GQkek`, `pCMzlm_PrU4`; see `10-paid-media-andromeda.md`).

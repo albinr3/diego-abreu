@@ -82,9 +82,11 @@ The goal is to avoid solving the same undocumented problem repeatedly.
 
 The business needs not only SOPs but also a process for creating, storing, updating, and communicating SOPs.
 
-## Systems over dependence on stars
+**Modular Micro-SOPs (`Eg3KwPob20w`):** Break large “macro-SOPs” (e.g., building a VSL funnel) into small reusable “micro-SOPs” (e.g., how to configure a thank-you page, GoHighLevel steps) that fit together like puzzle pieces across multiple funnels.
 
-Diego prefers strong structures that let solid people perform consistently rather than building an organization that depends on rare “superstar” employees. Treat this as an organizational philosophy, not a mathematical law.
+## Systems over dependence on stars (“Alemania vs. Brasil”)
+
+Diego prefers strong structures that let solid people perform consistently rather than building an organization that depends on rare “superstar” employees. In *Talent vs. Systems* (`hE35vCcZ-B0`, June 2026) and `HnPWVzSWhDU`, he illustrates this as **Germany / San Antonio Spurs (“Gattusos y Makeleles”)** vs. **Brazil / Messi**: if your business only works with an irreplaceable outlier, it collapses the day they leave; strong systems turn average operators into consistent performers. Treat this as an organizational philosophy, not a mathematical law.
 
 ## Sales training and leadership
 
@@ -132,3 +134,22 @@ Do not wait until the team is drowning to start building capacity.
 ## Offer connection
 
 Every offer should be evaluated not only on whether it sells but whether the business can deliver it at 2×, 5×, or 10× volume without destroying results or margins.
+
+---
+
+## 2026 Additions: People Selection & Growth Trade-Offs
+
+### 9 Keys for Choosing Partners, Clients & Hires (`TZ1jIByzooE`, Jan 2026)
+1. **99% of people do not change:** invest effort in selecting the right fit upfront instead of trying to reform incompatible people.
+2. **Ownership over excuses:** ask why past projects failed; high-value people take responsibility instead of blaming clients, bosses, or the market.
+3. **Excessive curiosity:** great operators ask deep questions and show genuine interest in how others built things.
+4. **Sharing credit:** strong teammates credit others instead of hoarding praise.
+5. **Generosity with knowledge:** giving more help than asked.
+6. **Feedback as challenge, not attack:** remove people who react defensively to direct feedback—otherwise you censor yourself until resentment breaks the relationship.
+7. **Obsession with keeping promises:** people who feel genuine pain when a client or teammate outcome falls short.
+8. **Energy givers vs. energy drainers vs. neutral points:** surround yourself with energy givers (optimistic, curious, proactive) and cut out chronic complainers who drain the room.
+
+### Scaling Portfolio & Speed-of-Execution Lessons (`U6gsLpY-66o`, Apr 2026)
+- **Boutique vs. full-scale separation:** Diego intentionally keeps his personal-brand consultancy smaller (~€50k–80k/mo organic) to know every client by name, while delegating high-volume scale to heavily systematized vehicles (e.g., his law-firm partnership at ~€100k front-end / €170k/mo total).
+- **Paying to compress time:** trying to figure out funnels/systems alone out of ego miscalculates opportunity cost (taking 2 years instead of 3 months means losing ~21 months of that revenue level).
+- **Value × Risk:** income scales when high value delivery is combined with assuming real risk—not on value or risk alone.

@@ -219,3 +219,25 @@ Client results later create:
 - easier future acquisition.
 
 Therefore design the offer to maximize the probability of real client success, not only initial conversion.
+
+---
+
+## 2025–2026 Expansions (From `@diegoabreu_` Brain)
+
+### 1. Niching by Vehicle vs. by Sector (`z6Ql009xyBk`, Jan 2026)
+- Do not trap horizontal services (CRM systems, process automation, internal ops, reporting) inside an overly narrow industry vertical unless marketing requires it.
+- **Alternative:** niche by **delivery vehicle + quantitative qualification criteria** (revenue floor, employee headcount, monthly lead volume, staff turnover).
+- Market preference: prioritize **B2B businesses with employees and payroll** over infoproduct sellers when seeking higher budgets and durable operational pain.
+
+### 2. Designing AI & Automation Offers (`PEXtwLhuzbA`, `D-GWxHqJWSE`)
+- **Avoid unfocused “360” bundles:** do not pitch commercial automation + internal ops/invoicing + employee GPT copilots in one front-end offer—it fragments ad angles and complicates the pitch.
+- **Lead with one commercial entry angle:** e.g., lead capture, *speed-to-lead* (<2 min), call confirmation, follow-up, or re-offer, because it ties directly to revenue. Once the client makes more money and hits operational bottlenecks, sell internal operations as an **upsell**.
+- **Pricing structure:** favor one-time implementation with 1 year of maintenance packaged into the upfront fee (e.g., €3,500 setup + €2,000 annual maintenance = €5,500) rather than trying to collect ongoing rev-share without daily operational presence.
+
+### 3. Selling Without Social Proof — No Free Work (`ujkjFS6Md3Q`, Feb 2026)
+- **Never work for free to get testimonials** (the only context Diego endorses working for free is to learn directly alongside a specific mentor).
+- **Never fabricate years of experience** or fake results.
+- Combine three legitimate levers instead:
+  1. **Brutal honesty + launch pricing:** openly state you just launched this offer and therefore offer a launch price that will double once case studies exist (without guarantees later).
+  2. **Risk reversal:** remove the client's downside fear with a clear refund/performance guarantee. For DWY consulting (`z6Ql009xyBk`), condition the guarantee on completing a step-by-step checklist and refund **only the difference** between net profit generated and the fee paid.
+  3. **Third-party methodology + prior background:** anchor credibility on proven industry systems (e.g., Accenture, McKinsey, HubSpot, ClickFunnels) that you have systematized, plus your transferable prior experience.

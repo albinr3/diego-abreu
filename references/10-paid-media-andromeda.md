@@ -111,3 +111,26 @@ to combine different winning angles into a persuasive system. Do not state that
 mechanism as verified fact, nor turn the speaker's examples into a blanket
 campaign prescription. For current platform behavior, use external primary
 documentation and label it separately from this source framework.
+
+---
+
+## 2025–2026 Creative & Economics Frameworks (From `@diegoabreu_` Brain)
+
+### 1. The 90/10 and 80/20 Creative Formula (`ft01G3GQkek`)
+- **90/10 ad rule:** ~90% of interruption-ad performance comes from creative quality and volume, vs. ~10% from technical media-buying tweaks (attribution windows, schedules, bid structures).
+- **80/20 inside the ad:** ~80% of an ad's impact sits in the first **5–10 seconds (hook + problem)** and ~20% in the body.
+- **Production workflow:** write **2 strong ad bodies separately**, then invest most effort testing hooks across three distinct axes:
+  1. **Angle** — the specific perspective/pain through which you enter the problem.
+  2. **Focus** — how you approach that angle (e.g., contrarian/polemic, statistical, authority, metaphorical).
+  3. **Narrative mold / format** — how you package it visually (before/after, IG question sticker, iPhone notes, podcast clip, etc.).
+- **AI copy warning (`KTrKHEGAV60`):** AI rarely writes distinct angles by default—it tends to rephrase the same angle. Force insider sector vocabulary and distinct angle hypotheses, then edit manually.
+
+### 2. Qualification Criteria in Ad Body & Landing (`-uKcJTPap7M`, `VqjBJoKj280`)
+- Never use vague descriptors (*“large catalog”*, *“predictable system”*) or low revenue caps (*“scale past €2,000/month”*—which disqualifies businesses already making more).
+- Embed **explicit quantitative qualification criteria** in both the ad body and landing headline (e.g., *“more than 100 listings and +€20,000/mo”*, *“private brands only, no dropshipping”*).
+- Match verb framing to delivery model: say *“cómo simplificamos”* (we do it) for DFY, not *“cómo simplificar”* (DIY/consulting).
+- Ensure tight **ad-to-landing message match**; most high-ticket “sales call problems” originate in vague ad/landing qualification.
+
+### 3. The Cheap-CPL Trap (`pCMzlm_PrU4`)
+- Never optimize campaigns for the cheapest Cost Per Lead (CPL). In Diego's 3-campaign example, the cheapest lead ($4.66) produced **0 sales calls**, whereas the highest CPL ($13.72) produced the lowest cost per sales call ($14).
+- The goal of paid acquisition is not minimizing CPL—it is maximizing **how much you can afford to pay** for a profitable customer so you can out-invest competitors in talent, systems, and client results.

@@ -152,9 +152,11 @@ Possible CTAs include:
 - send a keyword,
 - follow.
 
-## List hygiene
+## List hygiene & deliverability
 
 Diego describes suppressing contacts who have not opened for around 60 days and views unsubscribes as healthy when they remove uninterested contacts.
+
+In later 2026 consulting calls (`-uKcJTPap7M`), he also emphasizes checking technical deliverability (e.g., Promotions-tab placement or switching GoHighLevel sending servers/infrastructure) when list open rates suddenly drop despite strong copy, aiming to stay above ~35% open rate and ~1.5% CTR even on general B2B lists.
 
 ## Known contradiction
 
